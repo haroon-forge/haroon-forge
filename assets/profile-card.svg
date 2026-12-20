@@ -6,13 +6,16 @@
 <circle cx="140" cy="135" r="95" fill="#161b21" stroke="#7ee787" stroke-width="2.5"/>
 <clipPath id="avatarClip"><circle cx="140" cy="135" r="91"/></clipPath>
 <image x="49" y="44" width="182" height="182" href="data:image/jpeg;base64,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" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
-<text x="40" y="320" font-size="28.0" font-weight="700" fill="#e6edf3" letter-spacing="-0.3">Haroon</text>
-<text x="40" y="342" font-size="13" fill="#8b949e">@haroon-forge</text>
-<text x="40" y="370" font-size="11.2" fill="#c9d1d9">Developer in progress.</text>
-<text x="40" y="388" font-size="11.2" fill="#c9d1d9">Creator by passion.</text>
-<line x1="40" y1="400" x2="240" y2="400" stroke="#23282f"/>
-<text x="40" y="424" font-size="10.8"><tspan fill="#8b949e">LinkedIn:</tspan><tspan fill="#c9d1d9">&#160;/in/haroon-946603393</tspan></text>
-<line x1="40" y1="436" x2="240" y2="436" stroke="#23282f"/>
+<text x="40" y="292" font-size="28.0" font-weight="700" fill="#e6edf3" letter-spacing="-0.3">Haroon</text>
+<text x="40" y="314" font-size="13" fill="#8b949e">@haroon-forge</text>
+<text x="40" y="342" font-size="11.2" fill="#c9d1d9">CS student at Air University.</text>
+<text x="40" y="360" font-size="11.2" fill="#c9d1d9">Building clean, user-centric</text>
+<text x="40" y="378" font-size="11.2" fill="#c9d1d9">apps — learning in public.</text>
+<line x1="40" y1="390" x2="240" y2="390" stroke="#23282f"/>
+<text x="40" y="414" font-size="10.8"><tspan fill="#8b949e">Location:</tspan><tspan fill="#c9d1d9">&#160;Islamabad, Pakistan</tspan></text>
+<text x="40" y="435" font-size="10.8"><tspan fill="#8b949e">Mail:</tspan><tspan fill="#c9d1d9">&#160;haroonikram2512@gmail.com</tspan></text>
+<text x="40" y="456" font-size="10.8"><tspan fill="#8b949e">LinkedIn:</tspan><tspan fill="#c9d1d9">&#160;/in/haroon-946603393</tspan></text>
+<line x1="40" y1="468" x2="240" y2="468" stroke="#23282f"/>
 <rect x="40" y="486" width="96" height="62" rx="10" fill="#161b21" stroke="#23282f"/>
 <text x="52" y="513" font-size="20.0" font-weight="700" fill="#7ee787">[1]</text>
 <text x="52" y="532" font-size="10.5" fill="#8b949e">followers</text>
@@ -29,7 +32,7 @@
 <text x="298" y="150" font-size="15.0" fill="#c5b5fc" clip-path="url(#tagClip)"><tspan>&gt;&#160;building&#160;things&#160;for&#160;the&#160;web</tspan><tspan fill="#7ee787">_<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.42;0.5;0.92;1" dur="1.1s" begin="2.3s" repeatCount="indefinite"/></tspan></text>
 <rect x="298" y="168" width="508" height="102" rx="10" fill="#010409" stroke="#23282f"/>
 <text x="316" y="192" font-size="12.2"><tspan fill="#7ee787" font-weight="700">$</tspan><tspan fill="#e6edf3">&#160;whoami</tspan></text>
-<text x="316" y="213" font-size="12.2" fill="#a9b3bf">developer / learner / open-source fan</text>
+<text x="316" y="213" font-size="12.2" fill="#a9b3bf">CS student / developer / learner</text>
 <text x="316" y="234" font-size="12.2"><tspan fill="#7ee787" font-weight="700">$</tspan><tspan fill="#e6edf3">&#160;now --working-on</tspan></text>
 <text x="316" y="255" font-size="12.2" fill="#a9b3bf">CUTLINE — AI clipping studio</text>
 <rect x="298.0" y="284" width="65.4" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
@@ -42,20 +45,24 @@
 <text x="599.6" y="301" text-anchor="middle" font-size="11.5" fill="#c5b5fc">React</text>
 <rect x="635.9" y="284" width="72.3" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
 <text x="672.0" y="301" text-anchor="middle" font-size="11.5" fill="#7ee787">Next.js</text>
-<rect x="715.2" y="284" width="44.7" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
-<text x="737.5" y="301" text-anchor="middle" font-size="11.5" fill="#c5b5fc">Git</text>
-<rect x="298.0" y="316" width="72.3" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
-<text x="334.1" y="333" text-anchor="middle" font-size="11.5" fill="#7ee787">Node.js</text>
-<rect x="377.3" y="316" width="72.3" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
-<text x="413.4" y="333" text-anchor="middle" font-size="11.5" fill="#c5b5fc">FastAPI</text>
-<rect x="456.6" y="316" width="93.0" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
-<text x="503.1" y="333" text-anchor="middle" font-size="11.5" fill="#7ee787">PostgreSQL</text>
-<rect x="556.6" y="316" width="65.4" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
-<text x="589.3" y="333" text-anchor="middle" font-size="11.5" fill="#c5b5fc">Docker</text>
-<rect x="629.0" y="316" width="58.5" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
-<text x="658.2" y="333" text-anchor="middle" font-size="11.5" fill="#7ee787">Linux</text>
+<rect x="715.2" y="284" width="51.6" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
+<text x="741.0" y="301" text-anchor="middle" font-size="11.5" fill="#c5b5fc">Java</text>
+<rect x="298.0" y="316" width="44.7" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
+<text x="320.4" y="333" text-anchor="middle" font-size="11.5" fill="#7ee787">C++</text>
+<rect x="349.7" y="316" width="44.7" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
+<text x="372.1" y="333" text-anchor="middle" font-size="11.5" fill="#c5b5fc">SQL</text>
+<rect x="401.4" y="316" width="72.3" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
+<text x="437.5" y="333" text-anchor="middle" font-size="11.5" fill="#7ee787">Node.js</text>
+<rect x="480.7" y="316" width="72.3" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
+<text x="516.9" y="333" text-anchor="middle" font-size="11.5" fill="#c5b5fc">FastAPI</text>
+<rect x="560.0" y="316" width="93.0" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
+<text x="606.5" y="333" text-anchor="middle" font-size="11.5" fill="#7ee787">PostgreSQL</text>
+<rect x="660.0" y="316" width="44.7" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
+<text x="682.4" y="333" text-anchor="middle" font-size="11.5" fill="#c5b5fc">Git</text>
+<rect x="711.7" y="316" width="58.5" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
+<text x="741.0" y="333" text-anchor="middle" font-size="11.5" fill="#7ee787">Linux</text>
 <rect x="298.0" y="354" width="121.0" height="84" rx="12" fill="#161b21" stroke="#23282f"/>
-<text x="311.0" y="394" font-size="21.0" font-weight="700" fill="#7ee787">[0]</text>
+<text x="311.0" y="394" font-size="21.0" font-weight="700" fill="#7ee787">[8]</text>
 <text x="311.0" y="416" font-size="10.3" fill="#8b949e">commits</text>
 <rect x="427.0" y="354" width="121.0" height="84" rx="12" fill="#161b21" stroke="#23282f"/>
 <text x="440.0" y="394" font-size="21.0" font-weight="700" fill="#c5b5fc">[0]</text>
@@ -64,9 +71,9 @@
 <text x="569.0" y="394" font-size="21.0" font-weight="700" fill="#7ee787">[0]</text>
 <text x="569.0" y="416" font-size="10.3" fill="#8b949e">stars earned</text>
 <rect x="685.0" y="354" width="121.0" height="84" rx="12" fill="#161b21" stroke="#23282f"/>
-<text x="698.0" y="394" font-size="21.0" font-weight="700" fill="#c5b5fc">[0]</text>
+<text x="698.0" y="394" font-size="21.0" font-weight="700" fill="#c5b5fc">[1]</text>
 <text x="698.0" y="416" font-size="10.3" fill="#8b949e">day streak</text>
-<text x="298" y="460" font-size="10.3" fill="#8b949e">0 contributions in the last year</text>
+<text x="298" y="460" font-size="10.3" fill="#8b949e">1 contributions in the last year</text>
 <text x="696.0" y="460" font-size="10.0" fill="#8b949e">Less</text>
 <rect x="726.0" y="451.5" width="8.0" height="8.0" rx="2" fill="#161b21"/>
 <rect x="736.5" y="451.5" width="8.0" height="8.0" rx="2" fill="#1c5a2c"/>
@@ -126,7 +133,7 @@
 <rect x="778.0" y="470.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="788.0" y="470.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="798.0" y="470.0" width="8" height="8" rx="2.5" fill="#161b21"/>
-<rect x="808.0" y="470.0" width="8" height="8" rx="2.5" fill="#161b21"/>
+<rect x="808.0" y="470.0" width="8" height="8" rx="2.5" fill="#7ee787"/>
 <rect x="288.0" y="480.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="298.0" y="480.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="308.0" y="480.0" width="8" height="8" rx="2.5" fill="#161b21"/>

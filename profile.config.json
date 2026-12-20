@@ -3,12 +3,12 @@
   "name": "Haroon",
   "heading": "Hi, I'm",
   "tagline": "building things for the web",
-  "roles": "developer / learner / open-source fan",
+  "roles": "CS student / developer / learner",
   "now_working_on": "CUTLINE — AI clipping studio",
-  "bio": "",
-  "location": "",
+  "bio": "CS student at Air University. Building clean, user-centric apps — learning in public.",
+  "location": "Islamabad, Pakistan",
   "website": "",
-  "email": "",
+  "email": "haroonikram2512@gmail.com",
   "socials": [
     {
       "label": "LinkedIn",
@@ -18,17 +18,19 @@
     }
   ],
   "skills": [
-    { "name": "Python", "accent": "green" },
-    { "name": "JavaScript", "accent": "purple" },
-    { "name": "TypeScript", "accent": "green" },
-    { "name": "React", "accent": "purple" },
-    { "name": "Next.js", "accent": "green" },
-    { "name": "Git", "accent": "purple" },
-    { "name": "Node.js", "accent": "green" },
-    { "name": "FastAPI", "accent": "purple" },
-    { "name": "PostgreSQL", "accent": "green" },
-    { "name": "Docker", "accent": "purple" },
-    { "name": "Linux", "accent": "green" }
+    { "name": "Python" },
+    { "name": "JavaScript" },
+    { "name": "TypeScript" },
+    { "name": "React" },
+    { "name": "Next.js" },
+    { "name": "Java" },
+    { "name": "C++" },
+    { "name": "SQL" },
+    { "name": "Node.js" },
+    { "name": "FastAPI" },
+    { "name": "PostgreSQL" },
+    { "name": "Git" },
+    { "name": "Linux" }
   ],
   "projects": [
     {
@@ -52,14 +54,24 @@
       "stack": ["Electron", "React", "Vite", "Tailwind"]
     },
     {
+      "name": "haroon-portfolio",
+      "description": "Personal site — a quiet, tactile \"3D character\" portfolio",
+      "stack": ["Next.js", "Tailwind CSS", "Motion"]
+    },
+    {
       "name": "Mr Power Gym",
       "description": "Desktop app for running a gym's day-to-day operations",
       "stack": ["Electron", "JavaScript"]
     },
     {
-      "name": "haroon-portfolio",
-      "description": "Personal site — a quiet, tactile \"3D character\" portfolio",
-      "stack": ["Next.js", "Tailwind CSS", "Motion"]
+      "name": "PC Inventory Management System",
+      "description": "Full-stack desktop app with Swing GUI, CRUD operations and an optimized MySQL backend",
+      "stack": ["Java", "Swing", "MySQL"]
+    },
+    {
+      "name": "Bank Management System",
+      "description": "Console banking system with accounts, deposits/withdrawals and file-based records",
+      "stack": ["C++", "OOP"]
     }
   ]
 }

@@ -34,6 +34,11 @@ CONFIG_PATH = ROOT / "profile.config.json"
 DATA_PATH = ROOT / "data.json"
 README_PATH = ROOT / "README.md"
 
+# Subject of the commits the Refresh profile workflow creates. They are authored as the
+# user (so the history shows no bot), which means GitHub also counts them as the user's
+# activity - so the stats below subtract them to avoid a self-perpetuating refresh loop.
+REFRESH_COMMIT_PREFIX = "chore: update profile stats"
+
 # ──────────────────────────────────────────────────────────────────────────────
 # Palette (sampled from the reference design)
 # ──────────────────────────────────────────────────────────────────────────────
@@ -162,6 +167,13 @@ def scrape_contributions(username: str) -> tuple[dict, int | None]:
     return days, total
 
 
+def is_refresh_commit(item: dict, username: str) -> bool:
+    """True for commits created by the Refresh profile workflow in the profile repo."""
+    repo = ((item.get("repository") or {}).get("full_name") or "").lower()
+    message = ((item.get("commit") or {}).get("message") or "").strip()
+    return repo == f"{username}/{username}".lower() and message.startswith(REFRESH_COMMIT_PREFIX)
+
+
 def fetch_rest(username: str, token: str) -> dict:
     """Fetch profile + stats through the GitHub REST API (authenticated)."""
     headers = {
@@ -217,11 +229,17 @@ def fetch_rest(username: str, token: str) -> dict:
         query = urllib.parse.quote(f"author:{username}")
         data = json.loads(
             http_get(
-                f"https://api.github.com/search/commits?q={query}&per_page=1", headers=headers
+                f"https://api.github.com/search/commits?q={query}&per_page=100", headers=headers
             )
         )
         if data.get("total_count") is not None:
-            result["commits"] = int(data["total_count"])
+            items = data.get("items") or []
+            refresh = [it for it in items if is_refresh_commit(it, username)]
+            result["commits"] = max(int(data["total_count"]) - len(refresh), 0)
+            result["refresh_commit_dates"] = [
+                (((it.get("commit") or {}).get("author") or {}).get("date") or "")[:10]
+                for it in refresh
+            ]
     except Exception as exc:  # noqa: BLE001
         log("REST commit search failed:", exc)
 
@@ -298,6 +316,7 @@ def collect(cfg: dict, cached: dict, offline: bool = False) -> dict:
             log("profile scrape failed:", exc)
 
         # 2) Contribution calendar
+        calendar_scraped = False
         try:
             days, total = scrape_contributions(username)
             if days:
@@ -305,6 +324,7 @@ def collect(cfg: dict, cached: dict, offline: bool = False) -> dict:
                 data["total_contributions"] = (
                     total if total is not None else sum(1 for v in days.values() if v > 0)
                 )
+                calendar_scraped = True
         except Exception as exc:  # noqa: BLE001
             log("contributions scrape failed:", exc)
 
@@ -317,6 +337,13 @@ def collect(cfg: dict, cached: dict, offline: bool = False) -> dict:
             for key, value in (rest.get("profile") or {}).items():
                 if value:
                     data["profile"][key] = value
+            # The calendar counts the workflow's own refresh commits (authored as the user).
+            # Leave them out of the total so a refresh never triggers another refresh by itself.
+            refresh_dates = rest.get("refresh_commit_dates") or []
+            if calendar_scraped and refresh_dates and data.get("total_contributions") is not None:
+                cutoff = (dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=365)).isoformat()
+                recent = sum(1 for d in refresh_dates if d and d >= cutoff)
+                data["total_contributions"] = max(int(data["total_contributions"]) - recent, 0)
         else:
             log("no GITHUB_TOKEN set - keeping cached REST stats (commits, PRs, stars, repos)")
 
@@ -397,7 +424,7 @@ def build_info_rows(cfg: dict) -> list[tuple[str, str]]:
             rows.append((label, value))
     trimmed: list[tuple[str, str]] = []
     for label, value in rows[:4]:
-        budget = max(6, 30 - len(label) - 2)
+        budget = max(6, 31 - len(label) - 2)
         if len(value) > budget:
             value = value[: budget - 1] + "…"
         trimmed.append((label, value))
