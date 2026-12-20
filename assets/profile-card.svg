@@ -62,7 +62,7 @@
 <rect x="711.7" y="316" width="58.5" height="26" rx="13.0" fill="#161b21" stroke="#2a323c"/>
 <text x="741.0" y="333" text-anchor="middle" font-size="11.5" fill="#7ee787">Linux</text>
 <rect x="298.0" y="354" width="121.0" height="84" rx="12" fill="#161b21" stroke="#23282f"/>
-<text x="311.0" y="394" font-size="21.0" font-weight="700" fill="#7ee787">[8]</text>
+<text x="311.0" y="394" font-size="21.0" font-weight="700" fill="#7ee787">[7]</text>
 <text x="311.0" y="416" font-size="10.3" fill="#8b949e">commits</text>
 <rect x="427.0" y="354" width="121.0" height="84" rx="12" fill="#161b21" stroke="#23282f"/>
 <text x="440.0" y="394" font-size="21.0" font-weight="700" fill="#c5b5fc">[0]</text>

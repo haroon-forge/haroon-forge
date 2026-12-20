@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-card.svg?v=7bd88d8f" width="840" alt="Haroon (@haroon-forge) — terminal-style GitHub profile card: Hi, I'm Haroon, building things for the web. Profile, live stats and contribution graph." />
+<img src="assets/profile-card.svg?v=b05bb252" width="840" alt="Haroon (@haroon-forge) — terminal-style GitHub profile card: Hi, I'm Haroon, building things for the web. Profile, live stats and contribution graph." />
 
 </div>
 
