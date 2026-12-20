@@ -1,0 +1,65 @@
+{
+  "username": "haroon-forge",
+  "name": "Haroon",
+  "heading": "Hi, I'm",
+  "tagline": "building things for the web",
+  "roles": "developer / learner / open-source fan",
+  "now_working_on": "CUTLINE — AI clipping studio",
+  "bio": "",
+  "location": "",
+  "website": "",
+  "email": "",
+  "socials": [
+    {
+      "label": "LinkedIn",
+      "type": "linkedin",
+      "handle": "/in/haroon-946603393",
+      "url": "https://www.linkedin.com/in/haroon-946603393"
+    }
+  ],
+  "skills": [
+    { "name": "Python", "accent": "green" },
+    { "name": "JavaScript", "accent": "purple" },
+    { "name": "TypeScript", "accent": "green" },
+    { "name": "React", "accent": "purple" },
+    { "name": "Next.js", "accent": "green" },
+    { "name": "Git", "accent": "purple" },
+    { "name": "Node.js", "accent": "green" },
+    { "name": "FastAPI", "accent": "purple" },
+    { "name": "PostgreSQL", "accent": "green" },
+    { "name": "Docker", "accent": "purple" },
+    { "name": "Linux", "accent": "green" }
+  ],
+  "projects": [
+    {
+      "name": "CUTLINE",
+      "description": "AI clipping studio that turns long videos into ready-to-post vertical clips with captions",
+      "stack": ["Next.js", "React", "Python", "FastAPI"]
+    },
+    {
+      "name": "Quarry",
+      "description": "Multi-tenant business data extraction platform with provenance, dedupe and CSV/XLSX export",
+      "stack": ["Next.js", "TypeScript", "Prisma", "PostgreSQL"]
+    },
+    {
+      "name": "Quantum Scalp",
+      "description": "Autonomous multi-exchange micro-scalping platform with a 12-strategy engine and risk-first execution",
+      "stack": ["Python", "FastAPI", "Kotlin"]
+    },
+    {
+      "name": "SkyRoute Travel Desk",
+      "description": "Desktop flight-search workspace for travel agencies — compare fares, check seats, book",
+      "stack": ["Electron", "React", "Vite", "Tailwind"]
+    },
+    {
+      "name": "Mr Power Gym",
+      "description": "Desktop app for running a gym's day-to-day operations",
+      "stack": ["Electron", "JavaScript"]
+    },
+    {
+      "name": "haroon-portfolio",
+      "description": "Personal site — a quiet, tactile \"3D character\" portfolio",
+      "stack": ["Next.js", "Tailwind CSS", "Motion"]
+    }
+  ]
+}
