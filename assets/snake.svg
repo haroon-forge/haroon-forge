@@ -159,7 +159,7 @@
 <rect x="714.0" y="70.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="727.0" y="70.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="740.0" y="70.0" width="10" height="10" rx="2.5" fill="#161b21"/>
-<rect x="753.0" y="70.0" width="10" height="10" rx="2.5" fill="#161b21"/>
+<rect x="753.0" y="70.0" width="10" height="10" rx="2.5" fill="#237a39"><animate attributeName="fill" values="#237a39;#237a39;#0d1017" keyTimes="0;0.3204;0.3229" dur="50s" repeatCount="indefinite"/></rect>
 <rect x="77.0" y="83.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="90.0" y="83.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="103.0" y="83.0" width="10" height="10" rx="2.5" fill="#161b21"/>
@@ -212,6 +212,7 @@
 <rect x="714.0" y="83.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="727.0" y="83.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="740.0" y="83.0" width="10" height="10" rx="2.5" fill="#161b21"/>
+<rect x="753.0" y="83.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="77.0" y="96.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="90.0" y="96.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="103.0" y="96.0" width="10" height="10" rx="2.5" fill="#161b21"/>
