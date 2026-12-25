@@ -71,7 +71,7 @@
 <text x="569.0" y="394" font-size="21.0" font-weight="700" fill="#7ee787">[0]</text>
 <text x="569.0" y="416" font-size="10.3" fill="#8b949e">stars earned</text>
 <rect x="685.0" y="354" width="121.0" height="84" rx="12" fill="#161b21" stroke="#23282f"/>
-<text x="698.0" y="394" font-size="21.0" font-weight="700" fill="#c5b5fc">[4]</text>
+<text x="698.0" y="394" font-size="21.0" font-weight="700" fill="#c5b5fc">[5]</text>
 <text x="698.0" y="416" font-size="10.3" fill="#8b949e">day streak</text>
 <text x="298" y="460" font-size="10.3" fill="#8b949e">3 contributions in the last year</text>
 <text x="696.0" y="460" font-size="10.0" fill="#8b949e">Less</text>
@@ -345,7 +345,7 @@
 <rect x="778.0" y="510.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="788.0" y="510.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="798.0" y="510.0" width="8" height="8" rx="2.5" fill="#161b21"/>
-<rect x="808.0" y="510.0" width="8" height="8" rx="2.5" fill="#161b21"/>
+<rect x="808.0" y="510.0" width="8" height="8" rx="2.5" fill="#237a39"/>
 <rect x="288.0" y="520.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="298.0" y="520.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="308.0" y="520.0" width="8" height="8" rx="2.5" fill="#161b21"/>
@@ -398,6 +398,7 @@
 <rect x="778.0" y="520.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="788.0" y="520.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="798.0" y="520.0" width="8" height="8" rx="2.5" fill="#161b21"/>
+<rect x="808.0" y="520.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="288.0" y="530.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="298.0" y="530.0" width="8" height="8" rx="2.5" fill="#161b21"/>
 <rect x="308.0" y="530.0" width="8" height="8" rx="2.5" fill="#161b21"/>
