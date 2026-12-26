@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-card.svg?v=303f3de0" width="840" alt="Haroon (@haroon-forge) — terminal-style GitHub profile card: Hi, I'm Haroon, building things for the web. Profile, live stats and contribution graph." />
+<img src="assets/profile-card.svg?v=2d2aa68e" width="840" alt="Haroon (@haroon-forge) — terminal-style GitHub profile card: Hi, I'm Haroon, building things for the web. Profile, live stats and contribution graph." />
 
 </div>
 
@@ -25,7 +25,7 @@
 
 <div align="center">
 
-<img src="assets/snake.svg?v=aee78124" width="840" alt="Animated snake slithering across Haroon's contribution graph and eating contributions" />
+<img src="assets/snake.svg?v=e200b6e4" width="840" alt="Animated snake slithering across Haroon's contribution graph and eating contributions" />
 
 </div>
 

@@ -318,7 +318,7 @@
 <rect x="714.0" y="109.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="727.0" y="109.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="740.0" y="109.0" width="10" height="10" rx="2.5" fill="#161b21"/>
-<rect x="753.0" y="109.0" width="10" height="10" rx="2.5" fill="#161b21"/>
+<rect x="753.0" y="109.0" width="10" height="10" rx="2.5" fill="#237a39"><animate attributeName="fill" values="#237a39;#237a39;#0d1017" keyTimes="0;0.5374;0.5399" dur="50s" repeatCount="indefinite"/></rect>
 <rect x="77.0" y="122.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="90.0" y="122.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="103.0" y="122.0" width="10" height="10" rx="2.5" fill="#161b21"/>
@@ -371,6 +371,7 @@
 <rect x="714.0" y="122.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="727.0" y="122.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="740.0" y="122.0" width="10" height="10" rx="2.5" fill="#161b21"/>
+<rect x="753.0" y="122.0" width="10" height="10" rx="2.5" fill="#161b21"/>
 <rect x="-6.5" y="-6.5" width="13" height="13" rx="3.5" fill="#b9f6c0"><animateMotion dur="50s" repeatCount="indefinite" begin="-1.495s"><mpath xlink:href="#snakePath" href="#snakePath"/></animateMotion></rect>
 <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#7ee787" opacity="0.96"><animateMotion dur="50s" repeatCount="indefinite" begin="-1.380s"><mpath xlink:href="#snakePath" href="#snakePath"/></animateMotion></rect>
 <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#7ee787" opacity="0.92"><animateMotion dur="50s" repeatCount="indefinite" begin="-1.265s"><mpath xlink:href="#snakePath" href="#snakePath"/></animateMotion></rect>
